@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "728121342232",
+    "project_id": "mactosys-assessment",
+    "storage_bucket": "mactosys-assessment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728121342232:android:2fc6059eb5cd552cef466d",
+        "android_client_info": {
+          "package_name": "com.example.jayesh_assessment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgjxZS5RLwtc1IlPbFAf2JPZsFhoKHi14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
